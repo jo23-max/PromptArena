@@ -1277,7 +1277,7 @@
   <div class="welcome-glow"></div>
   <div class="welcome-badge">AI Prompt Engineering Championship</div>
   <div class="welcome-title">Prompt Detective</div>
-  <div class="welcome-subtitle">Second Round</div>
+  <div class="welcome-subtitle">First Round</div>
   <div class="welcome-stats">
     <div class="stat-box"><span class="stat-number">30</span><div class="stat-label">Questions</div></div>
     <div class="stat-box"><span class="stat-number">10</span><div class="stat-label">Minutes</div></div>
@@ -1404,7 +1404,6 @@
       <ul>
         <li>Use your clues as a <strong>starting point</strong> — rearrange, paraphrase, and expand freely</li>
         <li>Write as a <strong>complete image-generation prompt</strong>, not just a list of words</li>
-        <li><strong>Claude AI</strong> evaluates concept accuracy, structure, and creativity</li>
         <li>⚠️ <strong>Cannot be edited after submission</strong></li>
       </ul>
       <div class="structure-guide">💡 Suggested order: Subject → Clothing → Environment → Lighting → Mood → Camera → Style → Quality</div>
@@ -2451,7 +2450,7 @@ async function submitFinalPrompt(isAuto = false) {
     const tw = customTargetPrompt.toLowerCase().split(/\W+/);
     const uw = prompt.toLowerCase().split(/\W+/);
     const m = uw.filter(w => w.length > 3 && tw.includes(w)).length;
-    promptScore = Math.min(40, Math.round((m / Math.max(tw.length,1)) * 200));
+    promptScore = Math.min(40, Math.round((m / Math.max(tw.length,1)) * 40));
     aiReasoning = 'Scored by keyword analysis (AI evaluation unavailable).';
   }
 
